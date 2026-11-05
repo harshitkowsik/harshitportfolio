@@ -1,6 +1,6 @@
 # Harshit Kowsik Portfolio
 
-**Harshit Kowsik Portfolio** is a personal website project designed to showcase the skills, projects, achievements, and professional profile of Harshit Kowsik. Built as a modern, responsive, and interactive web portfolio, it serves as a digital resume and project gallery for networking, job applications, and personal branding.
+**Harshit Kowsik Portfolio** is a website project designed to showcase the skills, projects, achievements, and professional profile of Harshit Kowsik. Built as a modern, responsive, and interactive web portfolio, it serves as a digital resume and project gallery for networking, job applications, and personal branding.
 
 ---
 
